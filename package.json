@@ -1,0 +1,37 @@
+{
+  "name": "webapp-cli",
+  "version": "1.0.0",
+  "description": "An interactive CLI to create web app templates with various tech stacks",
+  "main": "bin/cli.js",
+  "bin": {
+    "webapp-cli": "./bin/cli.js",
+    "create-webapp": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cli",
+    "webapp",
+    "template",
+    "react",
+    "vue",
+    "typescript",
+    "tailwind",
+    "generator"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.2",
+    "figlet": "^1.9.4",
+    "fs-extra": "^11.3.3",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
